@@ -1,0 +1,6 @@
+pillow
+opencv-python
+numpy
+scikit-image
+pywin32
+keyboard
